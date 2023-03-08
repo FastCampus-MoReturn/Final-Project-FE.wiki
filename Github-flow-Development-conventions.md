@@ -44,7 +44,8 @@
 
 ## 풀리퀘스트 병합 후 
 
-### 저장소에 remote repo의 브런치 상태 반영
+### 저장소에 remote repo의 병합 된 main 브런치 상태 반영
+`git pull origin main`
 `git fetch --prune`
 
 ### 로컬 브런치 삭제
