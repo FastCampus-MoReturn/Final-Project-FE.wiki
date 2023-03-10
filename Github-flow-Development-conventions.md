@@ -1,7 +1,7 @@
 # Issuses Convention
 
 작성 시 Assignees 본인으로 설정
-라벨 Priority , Status , Tpye , Category 붙이기
+라벨 Priority , Status , Type , Category 붙이기
 
 # Pull request Convention
 
